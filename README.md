@@ -1,4 +1,4 @@
-使用DeepSeek-V4.1-Flash on dsh 0.2.2-rc.5 完成。
+使用DeepSeek-V4.1-Flash-1017 on dsh 0.2.2-rc.5 完成。
 
 # 提示词
 
